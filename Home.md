@@ -1,0 +1,1 @@
+A first pass at the Spyyn architecture: ![notes](http://i.imgur.com/U48lYr1.jpg)
